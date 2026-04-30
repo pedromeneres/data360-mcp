@@ -1,0 +1,17 @@
+{
+  "name": "data360-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP server for Data Cloud headless operations. Wraps the Data360 Apify actor modes as native MCP tools callable from Claude Desktop.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "data360-mcp": "./index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.7"
+  }
+}
